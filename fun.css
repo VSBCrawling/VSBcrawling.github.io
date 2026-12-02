@@ -13,8 +13,8 @@
   --white: #f6f9fc;
   --grit: #1f2a44;
 
-  --orange: #ff7a00;
-  --orange-dark: #d96400;
+  --orange: #c45a00;
+  --orange-dark: #9a4600;
   --sun: #ffb703;
   --fun-font: "Baloo 2", "Trebuchet MS", Arial, sans-serif;
 }
@@ -183,4 +183,17 @@ footer .tagline { font-family: var(--fun-font); font-size: 20px; display: block;
 
 @media (prefers-reduced-motion: reduce) {
   .feature-box:hover { transform: none !important; }
+}
+
+/* ---------- FAQ (native <details>: works with keyboard + screen readers) ---------- */
+details.faq-item > summary { list-style: none; display: block; }
+details.faq-item > summary::-webkit-details-marker { display: none; }
+details.faq-item[open] > .faq-answer { display: block; }
+details.faq-item[open] > .faq-question::after { content: "−"; }
+
+/* Visible keyboard focus everywhere */
+a:focus-visible, summary:focus-visible, button:focus-visible,
+input:focus-visible, select:focus-visible, textarea:focus-visible {
+  outline: 3px solid var(--sun);
+  outline-offset: 2px;
 }

@@ -270,8 +270,8 @@
       * { animation: none !important; transition: none !important; }
     }
     .class-banner {
-      background: #ff9900; color: #fff; text-align: center; padding: 22px 16px 24px;
-      border-bottom: 4px solid #e68a00;
+      background: #c45a00; color: #fff; text-align: center; padding: 22px 16px 24px;
+      border-bottom: 4px solid #9a4600;
     }
     .class-banner p { margin: 0 0 8px; }
     .class-banner-kicker { font-size: 16px; font-weight: bold; text-transform: uppercase; letter-spacing: 1px; }
@@ -424,25 +424,25 @@
 <div class="section">
   <h2>Got Questions? We’ve Got Answers 🙋</h2>
 
-  <div class="faq-item">
-    <div class="faq-question">How much space do you need?</div>
+  <details class="faq-item">
+    <summary class="faq-question">How much space do you need?</summary>
     <div class="faq-answer">A driveway, gym, field, or open indoor space works great.</div>
-  </div>
+  </details>
 
-  <div class="faq-item">
-    <div class="faq-question">Do you provide the RC vehicles?</div>
+  <details class="faq-item">
+    <summary class="faq-question">Do you provide the RC vehicles?</summary>
     <div class="faq-answer">Yes — we bring multiple high-quality RC crawlers for all skill levels.</div>
-  </div>
+  </details>
 
-  <div class="faq-item">
-    <div class="faq-question">What ages is this for?</div>
+  <details class="faq-item">
+    <summary class="faq-question">What ages is this for?</summary>
     <div class="faq-answer">We work with kids ages 3–18. Courses run from easy to expert, so every age gets to drive.</div>
-  </div>
+  </details>
 
-  <div class="faq-item">
-    <div class="faq-question">Do you travel?</div>
+  <details class="faq-item">
+    <summary class="faq-question">Do you travel?</summary>
     <div class="faq-answer">Yes — we serve Bucks & Montgomery County and surrounding areas.</div>
-  </div>
+  </details>
 </div>
 
 <!-- BOOK -->
@@ -475,19 +475,11 @@
   Serving Bucks &amp; Montgomery County, PA • <a href="mailto:vsb_crawling@yahoo.com" style="color:white;">vsb_crawling@yahoo.com</a> • <a href="https://www.facebook.com/share/1KHKme5Yqi/" target="_blank" rel="noopener" style="color:white;">Facebook</a>
 </footer>
 
-<script>
-  // FAQ toggle
-  document.querySelectorAll('.faq-question').forEach(q => {
-    q.addEventListener('click', () => {
-      const answer = q.nextElementSibling;
-      answer.style.display = answer.style.display === 'block' ? 'none' : 'block';
-    });
-  });
-</script>
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
   "@type": "LocalBusiness",
+  "@id": "https://vsbcrawling.github.io/#business",
   "name": "VSB Entertainment",
   "alternateName": "VSB RC Crawling",
   "description": "Mobile RC crawling birthday parties, summer camp programs, and school STEM events.",
@@ -506,6 +498,46 @@
 </script>
 
 <script data-goatcounter="https://vsbcrawling.goatcounter.com/count" async src="//gc.zgo.at/count.js"></script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "How much space do you need?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "A driveway, gym, field, or open indoor space works great."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Do you provide the RC vehicles?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Yes — we bring multiple high-quality RC crawlers for all skill levels."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "What ages is this for?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "We work with kids ages 3–18. Courses run from easy to expert, so every age gets to drive."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Do you travel?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Yes — we serve Bucks & Montgomery County and surrounding areas."
+      }
+    }
+  ]
+}
+</script>
 </body>
 </html>
 
